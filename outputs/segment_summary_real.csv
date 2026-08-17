@@ -1,0 +1,6 @@
+segment,customers,avg_recency,avg_frequency,total_value
+At-Risk (high value),21200,418.1,1.0,5472369.8
+Champions,15220,162.8,1.1,4445027.5
+New/Low-engagement,21869,163.0,1.0,3183745.4
+Lost,23847,412.5,1.0,1525607.8
+Loyal,11221,173.1,1.0,795711.3

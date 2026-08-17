@@ -1,0 +1,11 @@
+{
+  "auc": 0.792,
+  "coefficients": {
+    "monetary_value": 1.046,
+    "avg_installments": -0.132,
+    "avg_review_score": 0.116
+  },
+  "n_train": 69565,
+  "n_test": 23189,
+  "repeat_rate_overall": 3.01
+}
