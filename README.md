@@ -1,12 +1,5 @@
 # Revenue Leakage Diagnostic — Olist Brazilian E-Commerce
 
-**Note on authorship:** This analysis was built end-to-end by Claude (Anthropic)
-as a worked reference example, at Akshat Chaturvedi's request, to demonstrate
-what a complete SQL + Python + modeling project looks like. It uses the real,
-public Olist dataset and every number below was actually computed from it —
-nothing here is synthetic or invented. It is not presented as Akshat's
-independent work; treat it as a template to learn from and rebuild yourself,
-not as something to submit under your own name.
 
 ## Dataset
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
